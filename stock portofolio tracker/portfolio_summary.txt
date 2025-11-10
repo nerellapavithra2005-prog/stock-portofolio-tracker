@@ -1,0 +1,4 @@
+Stock Portfolio Summary
+AAPL: 130 × $180 = $23400
+
+Total Investment: $23400
